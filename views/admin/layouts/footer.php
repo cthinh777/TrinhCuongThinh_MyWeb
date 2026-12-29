@@ -1,1 +1,1 @@
-<footer class="admin-footer">Footer - © MyShop Admin</footer>
+<footer class="admin-footer">Bản quyền thuộc về GEARCT</footer>

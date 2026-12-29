@@ -12,7 +12,7 @@ $menuItems = [
     <nav class="sidebar-menu" aria-label="Menu quản trị">
         <?php foreach ($menuItems as $key => $item): ?>
             <a class="sidebar-link <?= (($activePage ?? "") === $key) ? "active" : "" ?>"
-               href="index.php?page=<?= htmlspecialchars($item["url"], ENT_QUOTES, "UTF-8") ?>">
+                href="index.php?page=<?= htmlspecialchars($item["url"], ENT_QUOTES, "UTF-8") ?>">
                 <?= htmlspecialchars($item["label"], ENT_QUOTES, "UTF-8") ?>
             </a>
         <?php endforeach; ?>
