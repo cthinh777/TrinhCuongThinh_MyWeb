@@ -1,0 +1,155 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f6fa;
+}
+
+/* KHUNG ADMIN */
+.admin-wrapper {
+    width: 95%;
+    max-width: 1200px;
+    margin: 30px auto;
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+/* HEADER */
+.header {
+    height: 60px;
+    background-color: #212529;
+    color: white;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 0 20px;
+}
+
+.logo {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.admin-account {
+    font-size: 14px;
+}
+
+.admin-account span {
+    margin-left: 5px;
+}
+
+/* MAIN */
+.main {
+    display: flex;
+    min-height: 260px;
+}
+
+/* SIDEBAR */
+.sidebar {
+    width: 28%;
+    background-color: #f1f3f5;
+    padding: 20px 10px;
+}
+
+.sidebar-title {
+    font-size: 11px;
+    font-weight: bold;
+    color: #78818b;
+    margin: 0 10px 10px;
+}
+
+.menu-item {
+    display: block;
+    padding: 9px 13px;
+    margin-bottom: 4px;
+
+    text-decoration: none;
+    color: #495057;
+
+    font-size: 14px;
+    border-radius: 5px;
+    transition: 0.2s;
+}
+
+.menu-item:hover {
+    background-color: #dce8fa;
+    color: #0d6efd;
+}
+
+.menu-item.active {
+    background-color: #0d6efd;
+    color: white;
+}
+
+/* CONTENT */
+.content {
+    flex: 1;
+    padding: 20px;
+    background-color: white;
+}
+
+.content-title {
+    font-size: 11px;
+    font-weight: bold;
+    color: #78818b;
+    margin-bottom: 15px;
+}
+
+.content-box {
+    min-height: 195px;
+
+    border: 2px dashed #ced4da;
+    border-radius: 7px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    padding: 20px;
+}
+
+.content-box h3 {
+    font-size: 20px;
+    font-weight: bold;
+    color: #343a40;
+    margin-bottom: 10px;
+}
+
+.content-box p {
+    font-size: 14px;
+    color: #78818b;
+}
+
+/* FOOTER */
+.footer {
+    background-color: #e9ecef;
+    padding: 12px;
+    text-align: center;
+    color: #6c757d;
+    font-size: 13px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .main {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+    }
+
+    .content {
+        width: 100%;
+    }
+}
