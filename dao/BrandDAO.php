@@ -26,7 +26,7 @@ class BrandDAO
             $brand->id = (int)$row["id"];
             $brand->slug = $row["slug"];
             $brand->description = $row["description"];
-            $brand->logo = $row["logo"];
+            $brand->logo = $row["image"];
             $brand->status = (int)$row["status"];
             $brand->createdAt = $row["created_at"];
             $brand->updatedAt = $row["updated_at"];
@@ -54,7 +54,7 @@ class BrandDAO
         $brand->id = (int)$row["id"];
         $brand->slug = $row["slug"];
         $brand->description = $row["description"];
-        $brand->logo = $row["logo"];
+        $brand->logo = $row["image"];
         $brand->status = (int)$row["status"];
         $brand->createdAt = $row["created_at"];
         $brand->updatedAt = $row["updated_at"];
@@ -66,9 +66,9 @@ class BrandDAO
     public function insert(Brand $brand): bool
     {
         $sql = "INSERT INTO brands
-                (name, slug, description, logo, status)
+                (name, slug, description, image, status)
                 VALUES
-                (:name, :slug, :description, :logo, :status)";
+                (:name, :slug, :description, :image, :status)";
 
         $stmt = $this->conn->prepare($sql);
 
@@ -76,7 +76,7 @@ class BrandDAO
             "name" => $brand->name,
             "slug" => $brand->slug,
             "description" => $brand->description,
-            "logo" => $brand->logo,
+            "image" => $brand->logo,
             "status" => $brand->status
         ]);
     }
@@ -88,7 +88,7 @@ class BrandDAO
                 name = :name,
                 slug = :slug,
                 description = :description,
-                logo = :logo,
+                image = :image,
                 status = :status
                 WHERE id = :id";
 
@@ -98,7 +98,7 @@ class BrandDAO
             "name" => $brand->name,
             "slug" => $brand->slug,
             "description" => $brand->description,
-            "logo" => $brand->logo,
+            "image" => $brand->logo,
             "status" => $brand->status,
             "id" => $brand->id
         ]);
