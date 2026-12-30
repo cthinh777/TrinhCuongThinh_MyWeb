@@ -20,7 +20,7 @@
         <div class="admin-main">
             <?php require __DIR__ . "/sidebar.php"; ?>
             <main class="admin-content">
-                <div class="content-caption">CONTENT</div>
+                <div class="content-caption"></div>
                 <section class="content-area">
                     <?= $content ?? "" ?>
                 </section>

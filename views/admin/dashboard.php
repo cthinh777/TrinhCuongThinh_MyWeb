@@ -4,7 +4,7 @@
     <!-- Tiêu đề -->
     <div class="dashboard-heading">
         <div>
-            <span class="dashboard-subtitle">GEARCT MANAGEMENT SYSTEM</span>
+            <span class="dashboard-subtitle">TRUNG TÂM PHỤ KIỆN MÁY TÍNH GEARCT</span>
             <h2>Tổng quan</h2>
             <p>Chào mừng bạn quay trở lại trang quản trị GearCT!</p>
         </div>
