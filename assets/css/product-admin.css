@@ -126,7 +126,7 @@
 
 .summary-orange {
     background: #fff3df;
-    color: #dc8a18
+    color: #646464
 }
 
 .summary-red {
@@ -348,7 +348,7 @@
     padding: 3px 6px;
     border-radius: 5px;
     background: #fff5d9;
-    color: #bb8015;
+    color: #c26b15;
     font-size: 9px;
     font-weight: 700
 }
@@ -371,7 +371,7 @@
 
 .stock-low {
     background: #fff3dc;
-    color: #bb7910
+    color: #b19e80
 }
 
 .stock-out,
@@ -382,8 +382,8 @@
 
 .product-action-edit,
 .product-action-delete {
-    width: 31px;
-    height: 31px;
+    width: 70px;
+    height: 50px;
     display: inline-grid;
     place-items: center;
     border: 0;
@@ -393,9 +393,9 @@
 }
 
 .product-action-edit {
-    margin-right: 4px;
-    background: #fff2d9;
-    color: #c58a17
+    margin-right: 10px;
+    background: #c293dd;
+    color: #31df88
 }
 
 .product-action-delete {
@@ -404,7 +404,7 @@
 }
 
 .product-action-edit:hover {
-    background: #f3bd43;
+    background: #816625;
     color: #fff;
     transform: translateY(-2px)
 }
@@ -533,7 +533,18 @@
     }
 }
 
-.product-thumb-image {
+.product-thumb {
+    width: 90px;
+    height: 90px;
+    min-width: 90px;
+    border-radius: 12px;
     object-fit: cover;
-    border: 1px solid #e4ebf4
+    display: block;
+}
+
+.product-thumb-image {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 12px;
 }
