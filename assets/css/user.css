@@ -1,0 +1,148 @@
+
+/* =================================
+   GEARCT - QUẢN LÝ NGƯỜI DÙNG
+================================= */
+
+.page-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 26px;
+    padding: 24px 28px;
+    background: linear-gradient(135deg, #ffffff, #f2f7ff);
+    border: 1px solid #e3ebf6;
+    border-radius: 16px;
+    box-shadow: 0 5px 18px rgba(25, 55, 95, 0.05);
+}
+
+.page-heading h1 {
+    margin: 0 0 7px;
+    color: #17365d;
+    font-size: 25px;
+    font-weight: 750;
+}
+
+.page-heading p {
+    color: #8190a5 !important;
+    font-size: 14px;
+}
+
+.page-heading .badge {
+    padding: 10px 17px;
+    border-radius: 10px;
+    background: #1479ed !important;
+    font-size: 13px;
+    font-weight: 650;
+}
+
+/* Bảng người dùng */
+.table-responsive {
+    overflow-x: auto;
+    background: #fff;
+    border: 1px solid #e5ebf3;
+    border-radius: 15px;
+    box-shadow: 0 6px 22px rgba(25, 55, 95, 0.05);
+}
+
+.table {
+    min-width: 850px;
+    margin-bottom: 0;
+    color: #33445c;
+    vertical-align: middle;
+}
+
+.table thead th {
+    padding: 17px 18px;
+    color: #52647d;
+    background: #f3f7fc;
+    border-bottom: 1px solid #e3eaf3;
+    font-size: 12px;
+    font-weight: 750;
+    text-transform: uppercase;
+    letter-spacing: .4px;
+    white-space: nowrap;
+}
+
+.table tbody td {
+    padding: 18px;
+    border-color: #edf1f6;
+    font-size: 13px;
+    white-space: nowrap;
+}
+
+.table tbody tr {
+    transition: background .2s ease;
+}
+
+.table-hover tbody tr:hover {
+    background: #f3f8ff;
+}
+
+/* ID */
+.table tbody td:first-child {
+    color: #8493a8;
+    font-weight: 650;
+}
+
+/* Họ tên */
+.table tbody td:nth-child(2) {
+    color: #19395f;
+    font-weight: 700;
+}
+
+/* Tên đăng nhập */
+.table tbody td:nth-child(3) {
+    color: #1479ed;
+    font-weight: 600;
+}
+
+/* Email */
+.table tbody td:nth-child(4) {
+    color: #71839a;
+}
+
+/* Vai trò */
+.table tbody td:nth-child(5) {
+    color: #52647d;
+    font-weight: 650;
+}
+
+/* Trạng thái */
+.table .badge {
+    padding: 7px 12px;
+    border-radius: 7px;
+    font-size: 12px;
+    font-weight: 650;
+}
+
+.table .text-bg-success {
+    background: #e5f8ee !important;
+    color: #16834b !important;
+}
+
+.table .text-bg-secondary {
+    background: #edf0f4 !important;
+    color: #64748b !important;
+}
+
+/* Thông báo lỗi */
+.alert-danger {
+    padding: 16px 20px;
+    border: 1px solid #ffd6d6;
+    border-radius: 12px;
+    background: #fff5f5;
+    color: #c03939;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .page-heading {
+        align-items: flex-start;
+        padding: 20px;
+    }
+
+    .page-heading h1 {
+        font-size: 21px;
+    }
+}

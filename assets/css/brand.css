@@ -1,0 +1,142 @@
+
+/* =================================
+   GEARCT - QUẢN LÝ THƯƠNG HIỆU
+================================= */
+
+.page-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 26px;
+    padding: 24px 28px;
+    background: linear-gradient(135deg, #ffffff, #f2f7ff);
+    border: 1px solid #e3ebf6;
+    border-radius: 16px;
+    box-shadow: 0 5px 18px rgba(25, 55, 95, 0.05);
+}
+
+.page-heading h1 {
+    margin: 0 0 7px;
+    color: #17365d;
+    font-size: 25px;
+    font-weight: 750;
+}
+
+.page-heading p {
+    color: #8190a5 !important;
+    font-size: 14px;
+}
+
+.page-heading .badge {
+    padding: 10px 17px;
+    border-radius: 10px;
+    background: #1479ed !important;
+    font-size: 13px;
+    font-weight: 650;
+}
+
+/* Bảng thương hiệu */
+.table-responsive {
+    overflow: hidden;
+    background: #fff;
+    border: 1px solid #e5ebf3;
+    border-radius: 15px;
+    box-shadow: 0 6px 22px rgba(25, 55, 95, 0.05);
+}
+
+.table {
+    margin-bottom: 0;
+    color: #33445c;
+    vertical-align: middle;
+}
+
+.table thead th {
+    padding: 17px 20px;
+    color: #52647d;
+    background: #f3f7fc;
+    border-bottom: 1px solid #e3eaf3;
+    font-size: 12px;
+    font-weight: 750;
+    text-transform: uppercase;
+    letter-spacing: .5px;
+    white-space: nowrap;
+}
+
+.table tbody td {
+    padding: 18px 20px;
+    border-color: #edf1f6;
+    font-size: 14px;
+}
+
+.table tbody tr {
+    transition: background .2s ease;
+}
+
+.table-hover tbody tr:hover {
+    background: #f3f8ff;
+}
+
+/* Cột ID */
+.table tbody td:first-child {
+    width: 80px;
+    color: #8493a8;
+    font-weight: 650;
+}
+
+/* Tên thương hiệu */
+.table tbody td:nth-child(2) {
+    color: #19395f;
+    font-weight: 700;
+}
+
+/* Slug */
+.table tbody td:nth-child(3) {
+    color: #71839a;
+    font-family: monospace;
+    font-size: 13px;
+}
+
+/* Trạng thái */
+.table .badge {
+    padding: 7px 12px;
+    border-radius: 7px;
+    font-size: 12px;
+    font-weight: 650;
+}
+
+.table .text-bg-success {
+    background: #e5f8ee !important;
+    color: #16834b !important;
+}
+
+.table .text-bg-secondary {
+    background: #edf0f4 !important;
+    color: #64748b !important;
+}
+
+/* Thông báo lỗi */
+.alert-danger {
+    padding: 16px 20px;
+    border: 1px solid #ffd6d6;
+    border-radius: 12px;
+    background: #fff5f5;
+    color: #c03939;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .page-heading {
+        align-items: flex-start;
+        padding: 20px;
+    }
+
+    .page-heading h1 {
+        font-size: 21px;
+    }
+
+    .table thead th,
+    .table tbody td {
+        padding: 13px;
+    }
+}

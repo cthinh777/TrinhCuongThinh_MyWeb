@@ -37,4 +37,32 @@ if (!isset($routes[$page])) {
 
 $controllerClass = $routes[$page];
 $controller = new $controllerClass();
-$controller->index();
+
+$action = $_GET["action"] ?? "index";
+
+if ($page === "category") {
+    switch ($action) {
+        case "index":
+            $controller->index();
+            break;
+
+        case "edit":
+            $controller->edit();
+            break;
+
+        case "update":
+            $controller->update();
+            break;
+
+        case "delete":
+            $controller->delete();
+            break;
+
+        default:
+            http_response_code(404);
+            echo "Không tìm thấy chức năng.";
+            break;
+    }
+} else {
+    $controller->index();
+}
